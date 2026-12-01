@@ -1,3 +1,37 @@
-.app {
+@use "./styles/mixins" as *;
+@use "./styles/variables" as *;
 
+.app {
+  height: 100vh;
+  width: 100vw;
+  @include tablet {
+    padding: 2.5rem;
+    background: $navy-50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    @include tablet {
+      background-color: white;
+      flex-direction: row;
+      gap: 0;
+      border-radius: 2rem;
+      box-shadow: 0 30px 60px 0 rgba(61, 108, 236, 0.15);
+    }
+  }
+  &__scoreCard {
+    @include tablet {
+      flex: 1;
+    }
+  }
+
+  &__summary {
+    @include tablet {
+      flex: 1;
+    }
+  }
 }

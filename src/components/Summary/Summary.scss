@@ -1,16 +1,25 @@
 @use "../../styles/typography" as *;
 @use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
 
 .summary {
-  padding-top: 1.5rem;
   padding-inline: 1.875rem;
   padding-bottom: 1.875rem;
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  background-color: white;
+  @include tablet {
+    padding: 2.8125rem 2.5rem;
+    gap: 2rem;
+    border-radius: 2rem;
+  }
   &__title {
     @include tp5-bold;
     color: $navy-950;
+    @include tablet {
+      @include tp4;
+    }
   }
 
   &__scores {

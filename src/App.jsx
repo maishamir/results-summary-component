@@ -8,10 +8,14 @@ import Summary from "./components/Summary/Summary";
 function App() {
   return (
     <main className="app">
-      <div className="app__scoreCard">
-        <ScoreCard />
+      <div className="app__container">
+        <div className="app__scoreCard">
+          <ScoreCard />
+        </div>
+        <div className="app__summary">
+          <Summary />
+        </div>
       </div>
-      <Summary />
     </main>
   );
 }

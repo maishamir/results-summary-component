@@ -1,5 +1,6 @@
 @use "../../styles/typography" as *;
 @use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
 
 .scoreForm {
   display: flex;
@@ -44,6 +45,7 @@
 
   &__title {
     @include tp5-med;
+
   }
 
   &__score {
