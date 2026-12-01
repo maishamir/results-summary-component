@@ -20,6 +20,11 @@
     gap: 2rem;
   }
 
+  @include desktop {
+    padding: 2.8125rem 3.375rem;
+    
+  }
+
   &__score {
     display: flex;
     flex-direction: column;

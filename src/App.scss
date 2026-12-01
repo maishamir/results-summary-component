@@ -22,6 +22,10 @@
       border-radius: 2rem;
       box-shadow: 0 30px 60px 0 rgba(61, 108, 236, 0.15);
     }
+
+    @include desktop {
+        max-width: 50%;
+    }
   }
   &__scoreCard {
     @include tablet {
