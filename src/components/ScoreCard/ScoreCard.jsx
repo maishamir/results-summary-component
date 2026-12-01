@@ -1,4 +1,5 @@
 import { scores } from "../../scores";
+import "./ScoreCard.scss";
 
 function calcAvg() {
   let sum = 0;
@@ -10,17 +11,21 @@ function calcAvg() {
 }
 
 function ScoreCard() {
-  console.log(calcAvg());
-  console.log(scores.length);
+  const avg = calcAvg();
 
   return (
     <article className="scoreCard">
-      <h2 className="scoreCard__label">Your Result: {calcAvg()}</h2>
-      <small className="scoreCard__subtitle">of 100</small>
+      <h2 className="scoreCard__label">Your Result:</h2>
+      <div className="scoreCard__score">
+        <h1 className="scoreCard__result">{avg}</h1>
+        <small className="scoreCard__subtitle">of 100</small>
+      </div>
 
       <div className="scoreCard__body">
         <h2 className="scoreCard__title">Great</h2>
-        <p className="scoreCard__text">You scored higher than 65% of the people who have taken these tests.</p>
+        <p className="scoreCard__text">
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
       </div>
     </article>
   );

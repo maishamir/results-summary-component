@@ -1,0 +1,71 @@
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.scoreCard {
+  background: $gradient-solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.8125rem 3.375rem;
+  border-radius: 2rem;
+
+  &__score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    // gap: 1rem;
+    // padding: 3.75rem;
+    position: relative;
+    height: 12.5rem;
+    width: 12.5rem;
+    z-index: 5;
+
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      height: 100%;
+      width: 100%;
+      background: $gradient-transparent;
+      border-radius: 1000px;
+      z-index: -1;
+    }
+  }
+  &__label {
+    @include tp4;
+    color: $navy-200;
+  }
+
+  &__result {
+    @include tp1;
+    color: white;
+    line-height: normal;
+    margin: 0;
+  }
+
+  &__subtitle {
+    @include tp5-bold;
+    color: $navy-200;
+    opacity: 50%;
+    margin-top: 0;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__title {
+    @include tp3;
+    color: white;
+  }
+
+  &__text {
+    @include tp5-med;
+    color: $navy-200;
+  }
+}
