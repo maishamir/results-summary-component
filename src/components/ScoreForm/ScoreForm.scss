@@ -1,0 +1,60 @@
+@use "../../styles/typography" as *;
+@use "../../styles/variables" as *;
+
+.scoreForm {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--category-bg);
+  padding: 1rem;
+  border-radius: 0.75rem;
+
+  &--reaction {
+    --category-bg: #{$red-50};
+    --category-color: #{$red-400};
+  }
+
+  &--memory {
+    --category-bg: #{$yellow-50};
+    --category-color: #{$yellow-400};
+  }
+
+  &--verbal {
+    --category-bg: #{$green-50};
+    --category-color: #{$green-500};
+  }
+
+  &--visual {
+    --category-bg: #{$blue-50};
+    --category-color: #{$blue-800};
+  }
+
+  &__label {
+    text-transform: capitalize;
+    display: flex;
+    align-items: center;
+    color: var(--category-color);
+    gap: 1rem;
+  }
+
+  &__icon {
+    height: 1.25rem;
+    width: 1.25rem;
+  }
+
+  &__title {
+    @include tp5-med;
+  }
+
+  &__score {
+    @include tp5-bold;
+    color: $navy-950;
+    opacity: 100%;
+    display: flex;
+    gap: 0.5rem;
+
+    &--tpt {
+        opacity: 50%;
+    }
+  }
+}
