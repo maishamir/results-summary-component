@@ -1,4 +1,4 @@
-[
+export const scores = [
   {
     "category": "Reaction",
     "score": 80,
@@ -20,3 +20,4 @@
     "icon": "./assets/images/icon-visual.svg"
   }
 ]
+
